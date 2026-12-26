@@ -20,6 +20,7 @@ dependencies = [
     "sphinx-sitemap>=2.2.0",
     "matplotlib>=3.9.0",
     "sphinxcontrib-budoux>=0.1.6",
+    "sphinxcontrib-mermaid>=2.1.1",
 ]
 
 [tool.uv]

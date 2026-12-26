@@ -6,7 +6,7 @@ BUILDDIR      = build
 REVEALJSDIR   = $(BUILDDIR)/revealjs
 
 # List of presentations
-PRESENTATIONS = 260223_ailt 260319_geeks_who_drink_in_nagasaki 260515_naite_lt 260519_engineer_plus_3 260620_pelican_hands_on 260626_naite_lt_unlearning 260908_yokatech_lt_jj 261023_aws_cbs_fukuoka
+PRESENTATIONS = 260223_ailt 260319_geeks_who_drink_in_nagasaki 260515_naite_lt 260519_engineer_plus_3 260620_pelican_hands_on 260626_naite_lt_unlearning 260908_yokatech_lt_jj 261023_aws_cbs_fukuoka 261226_jawsug_toyama_lt
 
 .PHONY: help Makefile all-slides clean-all $(PRESENTATIONS)
 

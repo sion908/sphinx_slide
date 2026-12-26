@@ -1,0 +1,41 @@
+/* Mermaid: 測定時とレンダリング時でフォントを揃え、ノード内の文字切れを防ぐ */
+.reveal .mermaid svg text,
+.reveal .mermaid svg tspan,
+.reveal .mermaid svg foreignObject * {
+    font-family: sans-serif !important;
+    text-shadow: none !important;
+    letter-spacing: normal !important;
+}
+
+/* ラベル領域の幅見積もりが足りない場合でも、文字を切らずに表示する */
+.reveal .mermaid svg foreignObject,
+.reveal .mermaid svg .label,
+.reveal .mermaid svg .nodeLabel,
+.reveal .mermaid svg .edgeLabel {
+    overflow: visible !important;
+}
+.reveal .mermaid svg .nodeLabel,
+.reveal .mermaid svg .edgeLabel,
+.reveal .mermaid svg .label div {
+    white-space: nowrap !important;
+}
+
+/* 構成図など、広く使いたい図 */
+.reveal .arch-big .mermaid-container > pre > svg,
+.reveal .arch-big pre.mermaid > svg {
+    height: 560px;
+}
+
+/* プロジェクター向けに線を太くする */
+.reveal .mermaid svg .node rect,
+.reveal .mermaid svg .node polygon,
+.reveal .mermaid svg .node path,
+.reveal .mermaid svg .node circle {
+    stroke-width: 3px !important;
+}
+.reveal .mermaid svg .flowchart-link {
+    stroke-width: 3px !important;
+}
+.reveal .mermaid svg .edgeLabel {
+    font-weight: bold;
+}
