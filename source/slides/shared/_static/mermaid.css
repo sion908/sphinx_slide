@@ -39,3 +39,14 @@
 .reveal .mermaid svg .edgeLabel {
     font-weight: bold;
 }
+
+/* figure の :align: center を、スライド内でも中央寄せにする */
+.reveal figure.align-center {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+.reveal figure.align-center > img {
+    margin-left: auto;
+    margin-right: auto;
+}
